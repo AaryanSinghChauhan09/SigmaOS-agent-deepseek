@@ -2,6 +2,8 @@
 name = "sigmaos_agent_deepseek"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS agent-deepseek component"
 
 [lib]
 name = "sigmaos_agent_deepseek"
