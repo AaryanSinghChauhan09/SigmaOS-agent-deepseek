@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-deepseek-maintenance
-description: Maintain SigmaOS-agent-deepseek (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-deepseek (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-deepseek Maintenance & Parity Skill
