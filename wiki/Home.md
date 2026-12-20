@@ -1,6 +1,6 @@
 # SigmaOS-agent-deepseek
 
-GitHub description is a placeholder; component scope remains unclassified.
+DeepSeek Coder integration.
 
 ## Overview
 
